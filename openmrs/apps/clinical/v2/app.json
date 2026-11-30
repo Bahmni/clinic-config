@@ -1,6 +1,6 @@
 {
   "patientInformation": {},
-  "practitionerIdentifierConfig": {
+  "practitionerIdentifier": {
     "system": "http://fhir.bahmni.org/identifier/provider-license",
     "translationKey": "PROVIDER_LICENSE_NUMBER"
   },
