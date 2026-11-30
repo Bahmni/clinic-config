@@ -2,7 +2,7 @@
   "patientInformation": {},
   "practitionerIdentifierConfig": {
     "system": "http://fhir.bahmni.org/identifier/provider-license",
-    "displayLabel": "PROVIDER_LICENSE_NUMBER"
+    "translationKey": "PROVIDER_LICENSE_NUMBER"
   },
   "actions": [],
   "dashboards": [

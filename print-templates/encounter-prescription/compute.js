@@ -31,7 +31,7 @@ module.exports = {
       vitals: buildVitals(fhirPath, resolved?.vitals),
 
       providerName: fhirPath(provider, 'name.first().text') ?? '',
-      ...buildProviderLicense(translate, provider, context.practitionerIdentifierSystem, context.practitionerIdentifierLabel),
+      ...buildProviderLicense(translate, provider, context.practitionerIdentifierSystem, context.practitionerIdentifierTranslationKey),
     };
   },
 };
