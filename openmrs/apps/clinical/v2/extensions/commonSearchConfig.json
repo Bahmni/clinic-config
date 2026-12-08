@@ -1,0 +1,104 @@
+[
+  {
+    "context": "patient",
+    "translationKey": "ADVANCED_SEARCH_LABEL",
+    "requiredPrivileges": [
+      "app:clinical"
+    ],
+    "url": "/openmrs/ws/rest/v1/patient/search",
+    "pageSize": 10,
+    "batchSize": 50,
+    "criteria": [
+      {
+        "id": "given-name",
+        "field": {
+          "key": "names.givenName"
+        },
+        "translationKey": "PATIENT_QUEUE_CRITERION_GIVEN_NAME",
+        "default": true,
+        "input": {
+          "kind": "text",
+          "placeholderTranslationKey": "PATIENT_QUEUE_CRITERION_GIVEN_NAME_PLACEHOLDER"
+        }
+      },
+      {
+        "id": "family-name",
+        "field": {
+          "key": "names.familyName"
+        },
+        "translationKey": "PATIENT_QUEUE_CRITERION_FAMILY_NAME",
+        "input": {
+          "kind": "text",
+          "placeholderTranslationKey": "PATIENT_QUEUE_CRITERION_FAMILY_NAME_PLACEHOLDER"
+        }
+      },
+      {
+        "id": "gender",
+        "field": {
+          "key": "gender"
+        },
+        "translationKey": "PATIENT_QUEUE_CRITERION_GENDER",
+        "input": {
+          "kind": "options",
+          "placeholderTranslationKey": "PATIENT_QUEUE_CRITERION_GENDER_PLACEHOLDER",
+          "options": [
+            {
+              "translationKey": "GENDER_F",
+              "value": "F"
+            },
+            {
+              "translationKey": "GENDER_M",
+              "value": "M"
+            }
+          ]
+        }
+      },
+      {
+        "id": "birthdate",
+        "field": {
+          "key": "birthdate"
+        },
+        "translationKey": "PATIENT_QUEUE_CRITERION_BIRTHDATE",
+        "input": {
+          "kind": "date",
+          "placeholderTranslationKey": "PATIENT_QUEUE_CRITERION_BIRTHDATE_PLACEHOLDER",
+          "rangeAllowed": true
+        }
+      }
+    ],
+    "resultFields": [
+      {
+        "translationKey": "PATIENT_QUEUE_COLUMN_IDENTIFIER",
+        "expression": "identifiers[preferred = true][0].identifier",
+        "enableSort": true,
+        "action": "openPatient"
+      },
+      {
+        "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
+        "expression": "name.givenName & \" \" & name.familyName",
+        "enableSort": true
+      },
+      {
+        "translationKey": "PATIENT_QUEUE_COLUMN_GENDER",
+        "expression": "gender",
+        "transform": "formatGender"
+      },
+      {
+        "translationKey": "PATIENT_QUEUE_COLUMN_BIRTH_DATE",
+        "expression": "birthdate",
+        "transform": "formatDate",
+        "enableSort": true
+      }
+    ],
+    "actions": [
+      {
+        "key": "openPatient",
+        "type": "navigate",
+        "requiredPrivileges": [
+          "app:clinical"
+        ],
+        "navigationURL": "/bahmni-v2/clinical/{uuid}"
+      }
+    ]
+  }
+]
