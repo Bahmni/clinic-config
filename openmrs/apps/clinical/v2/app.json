@@ -1,5 +1,9 @@
 {
   "patientInformation": {},
+  "practitionerIdentifier": {
+    "system": "http://fhir.bahmni.org/identifier/provider-license",
+    "translationKey": "PROVIDER_LICENSE_NUMBER"
+  },
   "extensions": [
     {
       "id": "bahmni.clinical.v2.search.activePatients",
