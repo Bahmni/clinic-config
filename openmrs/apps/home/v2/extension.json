@@ -9,12 +9,12 @@
     "order": 1,
     "requiredPrivilege": "app:registration"
   },
-  "clinical": {
-    "id": "bahmni.clinical",
+  "clinicalNew": {
+    "id": "bahmni.clinical.new",
     "extensionPointId": "org.bahmni.home.dashboard",
     "type": "link",
     "translationKey": "MODULE_LABEL_CLINICAL_KEY",
-    "url": "/bahmni/clinical/index.html#/default/patient/search",
+    "url": "/bahmni-v2/clinical/",
     "icon": "fa-stethoscope",
     "order": 2,
     "requiredPrivilege": "app:clinical"
@@ -109,5 +109,15 @@
     "icon": "fa-user",
     "order": 1,
     "requiredPrivilege": "app:legacy-registration"
+  },
+  "clinicalLegacy": {
+    "id": "bahmni.clinical",
+    "extensionPointId": "org.bahmni.home.dashboard",
+    "type": "link",
+    "translationKey": "MODULE_LABEL_CLINICAL_LEGACY_KEY",
+    "url": "/bahmni/clinical/index.html#/default/patient/search",
+    "icon": "fa-stethoscope",
+    "order": 2,
+    "requiredPrivilege": "app:legacy-clinical"
   }
 }

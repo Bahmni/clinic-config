@@ -1,0 +1,62 @@
+{
+  "patientDetailUrl": "/clinical/{{patientUuid}}",
+  "customAttributes": [
+    {
+      "translationKey": "REGISTRATION_PATIENT_SEARCH_DROPDOWN_PHONE_NUMBER",
+      "type": "person",
+      "fields": [
+        "phoneNumber",
+        "alternatePhoneNumber"
+      ],
+      "expectedFields": [
+        {
+          "field": "phoneNumber",
+          "translationKey": "REGISTRATION_PATIENT_SEARCH_HEADER_PHONE_NUMBER"
+        },
+        {
+          "field": "alternatePhoneNumber",
+          "translationKey": "REGISTRATION_PATIENT_SEARCH_HEADER_ALTERNATE_PHONE_NUMBER"
+        }
+      ]
+    },
+    {
+      "translationKey": "REGISTRATION_PATIENT_SEARCH_DROPDOWN_EMAIL",
+      "type": "person",
+      "fields": [
+        "email"
+      ],
+      "expectedFields": [
+        {
+          "field": "email",
+          "translationKey": "REGISTRATION_PATIENT_SEARCH_HEADER_EMAIL"
+        }
+      ]
+    },
+    {
+      "translationKey": "REGISTRATION_PATIENT_SEARCH_DROPDOWN_VILLAGE",
+      "type": "address",
+      "fields": [
+        "city_village"
+      ],
+      "expectedFields": [
+        {
+          "field": "city_village",
+          "translationKey": "REGISTRATION_PATIENT_SEARCH_HEADER_VILLAGE"
+        }
+      ]
+    },
+    {
+      "translationKey": "REGISTRATION_PATIENT_SEARCH_DROPDOWN_LOCALITY",
+      "type": "address",
+      "fields": [
+        "address2"
+      ],
+      "expectedFields": [
+        {
+          "field": "address2",
+          "translationKey": "REGISTRATION_PATIENT_SEARCH_HEADER_LOCALITY"
+        }
+      ]
+    }
+  ]
+}

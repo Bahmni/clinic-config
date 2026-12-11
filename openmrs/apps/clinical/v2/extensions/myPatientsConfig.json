@@ -1,0 +1,42 @@
+{
+  "view": "table",
+  "url": "/openmrs/ws/rest/v1/bahmnicore/sql",
+  "params": {
+    "q": "emrapi.sqlSearch.activePatientsByProvider",
+    "v": "full",
+    "location_uuid": "{locationUuid}",
+    "provider_uuid": "{providerUuid}"
+  },
+  "requires": [
+    "locationUuid",
+    "providerUuid"
+  ],
+  "refreshTime": 30,
+  "resultFields": [
+    {
+      "translationKey": "PATIENT_QUEUE_COLUMN_IMAGE",
+      "type": "image",
+      "expression": "\"/openmrs/ws/rest/v1/patientImage?patientUuid=\" & uuid"
+    },
+    {
+      "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
+      "expression": "name",
+      "action": "openPatient"
+    },
+    {
+      "translationKey": "PATIENT_QUEUE_COLUMN_IDENTIFIER",
+      "expression": "identifier",
+      "action": "openPatient"
+    }
+  ],
+  "actions": [
+    {
+      "key": "openPatient",
+      "type": "navigate",
+      "requiredPrivileges": [
+        "app:clinical"
+      ],
+      "navigationURL": "/bahmni-v2/clinical/{uuid}"
+    }
+  ]
+}
