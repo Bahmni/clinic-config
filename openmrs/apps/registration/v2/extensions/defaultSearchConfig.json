@@ -1,5 +1,5 @@
 {
-    "customAttributes": [
+    "searchFields": [
       {
         "translationKey": "REGISTRATION_PATIENT_SEARCH_DROPDOWN_PHONE_NUMBER",
         "fields": ["phoneNumber", "alternatePhoneNumber"],
