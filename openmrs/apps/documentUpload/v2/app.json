@@ -1,0 +1,48 @@
+{
+  "extensions": [
+    {
+      "id": "bahmni.documentUpload.v2.search.activePatients",
+      "extensionPointId": "org.bahmni.documentUpload.v2.search",
+      "translationKey": "MODULE_LABEL_ACTIVE_PATIENTS_KEY",
+      "requiredPrivileges": ["Add DocumentReference", "Get DocumentReference"],
+      "order": 1,
+      "extensionParams": {
+        "searchHandler": "apiList",
+        "configUrl": "/bahmni_config/openmrs/apps/documentUpload/v2/extensions/activePatientsConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.documentUpload.v2.search.activePatientsLegacy",
+      "extensionPointId": "org.bahmni.documentUpload.v2.search",
+      "translationKey": "MODULE_LABEL_ACTIVE_PATIENTS_KEY_LEGACY_KEY",
+      "requiredPrivileges": ["app:patient-documents:legacyPatientTabs"],
+      "order": 2,
+      "extensionParams": {
+        "searchHandler": "apiList",
+        "configUrl": "/bahmni_config/openmrs/apps/documentUpload/v2/extensions/activePatientsLegacyConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.documentUpload.v2.search.allPatients",
+      "extensionPointId": "org.bahmni.documentUpload.v2.search",
+      "translationKey": "MODULE_LABEL_ALL_PATIENTS_KEY",
+      "requiredPrivileges": ["Add DocumentReference", "Get DocumentReference"],
+      "order": 3,
+      "extensionParams": {
+        "searchHandler": "defaultSearch",
+        "configUrl": "/bahmni_config/openmrs/apps/documentUpload/v2/extensions/defaultSearchConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.documentUpload.v2.search.advancedSearch",
+      "extensionPointId": "org.bahmni.documentUpload.v2.search",
+      "translationKey": "ADVANCED_SEARCH_LABEL",
+      "requiredPrivileges": ["Add DocumentReference", "Get DocumentReference"],
+      "order": 5,
+      "extensionParams": {
+        "searchHandler": "commonSearch",
+        "configUrl": "/bahmni_config/openmrs/apps/documentUpload/v2/extensions/commonSearchConfig.json"
+      }
+    }
+  ]
+}
