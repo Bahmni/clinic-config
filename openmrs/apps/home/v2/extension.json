@@ -75,7 +75,7 @@
     "extensionPointId": "org.bahmni.home.dashboard",
     "type": "link",
     "translationKey": "MODULE_LABEL_PATIENT_DOCUMENTS_KEY",
-    "url": "/bahmni/document-upload/?encounterType=Patient Document&topLevelConcept=Patient Document&defaultOption=Patient file",
+    "url": "/bahmni-v2/patient-documents/",
     "icon": "fa-file-medical",
     "order": 8,
     "requiredPrivilege": "app:patient-documents"
