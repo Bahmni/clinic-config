@@ -16,16 +16,14 @@
       "expression": "\"/openmrs/ws/rest/v1/patientImage?patientUuid=\" & uuid"
     },
     {
-      "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
-      "expression": "name",
-      "enableSort": true,
-      "action": "openPatient"
-    },
-    {
       "translationKey": "PATIENT_QUEUE_COLUMN_IDENTIFIER",
       "expression": "identifier",
       "enableSort": true,
       "action": "openPatient"
+    },
+    {
+      "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
+      "expression": "name"
     }
   ],
   "actions": [
