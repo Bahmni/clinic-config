@@ -4,6 +4,63 @@
     "system": "http://fhir.bahmni.org/identifier/provider-license",
     "translationKey": "PROVIDER_LICENSE_NUMBER"
   },
+  "extensions": [
+    {
+      "id": "bahmni.clinical.v2.search.activePatients",
+      "extensionPointId": "org.bahmni.clinical.v2.search",
+      "translationKey": "MODULE_LABEL_ACTIVE_KEY",
+      "requiredPrivileges": ["app:clinical"],
+      "order": 1,
+      "extensionParams": {
+        "searchHandler": "apiList",
+        "configUrl": "/bahmni_config/openmrs/apps/clinical/v2/extensions/activePatientsConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.clinical.v2.search.activePatientsLegacy",
+      "extensionPointId": "org.bahmni.clinical.v2.search",
+      "translationKey": "MODULE_LABEL_ACTIVE_LEGACY_KEY",
+      "requiredPrivileges": ["app:clinical:legacyPatientTabs"],
+      "order": 2,
+      "extensionParams": {
+        "searchHandler": "apiList",
+        "configUrl": "/bahmni_config/openmrs/apps/clinical/v2/extensions/activePatientsLegacyConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.clinical.v2.search.myPatients",
+      "extensionPointId": "org.bahmni.clinical.v2.search",
+      "translationKey": "MODULE_LABEL_MY_PATIENTS_KEY",
+      "requiredPrivileges": ["app:clinical"],
+      "order": 3,
+      "extensionParams": {
+        "searchHandler": "apiList",
+        "configUrl": "/bahmni_config/openmrs/apps/clinical/v2/extensions/myPatientsConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.clinical.v2.search.all",
+      "extensionPointId": "org.bahmni.clinical.v2.search",
+      "translationKey": "MODULE_LABEL_ALL_KEY",
+      "requiredPrivileges": ["app:clinical"],
+      "order": 8,
+      "extensionParams": {
+        "searchHandler": "defaultSearch",
+        "configUrl": "/bahmni_config/openmrs/apps/clinical/v2/extensions/defaultSearchConfig.json"
+      }
+    },
+    {
+      "id": "bahmni.clinical.v2.search.commonSearch",
+      "extensionPointId": "org.bahmni.clinical.v2.search",
+      "translationKey": "ADVANCED_SEARCH_LABEL",
+      "requiredPrivileges": ["app:clinical"],
+      "order": 10,
+      "extensionParams": {
+        "searchHandler": "commonSearch",
+        "configUrl": "/bahmni_config/openmrs/apps/clinical/v2/extensions/commonSearchConfig.json"
+      }
+    }
+  ],
   "actions": [],
   "dashboards": [
     {
