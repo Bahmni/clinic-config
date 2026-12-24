@@ -21,11 +21,13 @@
     {
       "translationKey": "PATIENT_QUEUE_COLUMN_IDENTIFIER",
       "expression": "identifier",
+      "enableSort": true,
       "action": "openPatient"
     },
     {
       "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
-      "expression": "name"
+      "expression": "name",
+      "enableSort": true
     }
   ],
   "actions": [

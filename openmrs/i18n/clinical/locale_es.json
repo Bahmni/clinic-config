@@ -121,5 +121,9 @@
   "PATIENT_QUEUE_CRITERION_BIRTHDATE": "Fecha de nacimiento",
   "PATIENT_QUEUE_CRITERION_BIRTHDATE_PLACEHOLDER": "Seleccione la fecha de nacimiento",
   "PATIENT_QUEUE_COLUMN_GENDER": "Género",
-  "PATIENT_QUEUE_COLUMN_BIRTH_DATE": "Fecha de nacimiento"
+  "PATIENT_QUEUE_COLUMN_BIRTH_DATE": "Fecha de nacimiento",
+  "GENDER_F": "Femenino",
+  "GENDER_M": "Masculino",
+  "REGISTRATION_PATIENT_SEARCH_HEADER_PHONE_NUMBER": "Número de Teléfono",
+  "REGISTRATION_PATIENT_SEARCH_HEADER_ALTERNATE_PHONE_NUMBER": "Número de Teléfono Alternativo"
 }
