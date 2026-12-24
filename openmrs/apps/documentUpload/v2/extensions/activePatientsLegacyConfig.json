@@ -23,7 +23,8 @@
     },
     {
       "translationKey": "PATIENT_QUEUE_COLUMN_NAME",
-      "expression": "name"
+      "expression": "name",
+      "enableSort": true
     }
   ],
   "actions": [
