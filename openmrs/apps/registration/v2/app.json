@@ -1,111 +1,145 @@
 {
   "defaultVisitType": "OPD",
   "patientInformation": {
-    "defaultIdentifierPrefix": "ABC",
-    "patientNameDisplayOrder": [
-      "firstName",
-      "middleName",
-      "lastName"
-    ],
-    "showBirthTime": true,
-    "showDOBEstimated": true,
-    "showEnterManually": false,
-    "showMiddleName": true,
-    "showLastName": true,
-    "isFirstNameMandatory": true,
-    "isMiddleNameMandatory": false,
-    "isGenderMandatory": true,
-    "isDateOfBirthMandatory": true,
-    "isLastNameMandatory": true,
     "addressHierarchy": {
       "showAddressFieldsTopDown": false,
       "strictAutocompleteFromLevel": "postalCode"
-    },
-    "additionalPatientInformation": {
-      "translationKey": "REGISTRATION_ADDITIONAL_PATIENT_INFORMATION_TITLE",
-      "attributes": [
-        {
-          "field": "distanceFromCenter",
-          "translationKey": "REGISTRATION_DISTANCE_FROM_CENTER"
-        },
-        {
-          "field": "isUrban",
-          "translationKey": "REGISTRATION_IS_URBAN"
-        },
-        {
-          "field": "cluster",
-          "translationKey": "REGISTRATION_CLUSTER"
-        },
-        {
-          "field": "RationCard",
-          "translationKey": "REGISTRATION_RATION_CARD"
-        },
-        {
-          "field": "familyIncome",
-          "translationKey": "REGISTRATION_FAMILY_INCOME"
-        },
-        {
-          "field": "debt",
-          "translationKey": "REGISTRATION_DEBT"
-        },
-        {
-          "field": "email",
-          "translationKey": "REGISTRATION_EMAIL"
-        }
-      ]
-    },
-    "contactInformation": {
-      "translationKey": "REGISTRATION_CONTACT_INFORMATION_TITLE",
-      "attributes": [
-        {
-          "field": "phoneNumber",
-          "translationKey": "REGISTRATION_PHONE_NUMBER",
-          "required": true
-        },
-        {
-          "field": "alternatePhoneNumber",
-          "translationKey": "REGISTRATION_ALTERNATE_PHONE_NUMBER"
-        }
-      ]
     }
   },
   "registrationForm": {
     "sections": [
       {
-        "name": "Address Information",
-        "translationKey": "REGISTRATION_SECTION_ADDRESS_DETAILS",
-        "controls": [
+        "id": "basic",
+        "label": "REGISTRATION_SECTION_BASIC_INFO"
+      },
+      {
+        "id": "address",
+        "label": "REGISTRATION_SECTION_ADDRESS_DETAILS"
+      },
+      {
+        "id": "contact",
+        "label": "REGISTRATION_SECTION_CONTACT_DETAILS"
+      },
+      {
+        "id": "additional",
+        "label": "REGISTRATION_SECTION_ADDITIONAL_INFO"
+      },
+      {
+        "id": "identifiers",
+        "label": "REGISTRATION_SECTION_IDENTIFIERS"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "profile",
+        "section": "basic",
+        "attributes": [
           {
-            "type": "address"
+            "name": "firstName",
+            "required": true,
+            "shown": true
+          },
+          {
+            "name": "middleName",
+            "required": false,
+            "shown": true
+          },
+          {
+            "name": "lastName",
+            "required": true,
+            "shown": true
+          },
+          {
+            "name": "gender",
+            "required": true,
+            "shown": true
+          },
+          {
+            "name": "dateOfBirth",
+            "required": true,
+            "shown": true
+          },
+          {
+            "name": "dateOfBirthEstimated",
+            "shown": true
+          },
+          {
+            "name": "birthTime",
+            "shown": true
+          },
+          {
+            "name": "patientIdEnteredManually",
+            "shown": false
           }
         ]
       },
       {
-        "name": "Contact Information",
-        "translationKey": "REGISTRATION_SECTION_CONTACT_DETAILS",
-        "controls": [
+        "type": "address",
+        "section": "address"
+      },
+      {
+        "type": "contactInfo",
+        "section": "contact",
+        "label": "REGISTRATION_CONTACT_INFORMATION_TITLE",
+        "attributes": [
           {
-            "type": "contactInfo"
+            "name": "phoneNumber",
+            "label": "REGISTRATION_PHONE_NUMBER",
+            "required": true,
+            "shown": true
+          },
+          {
+            "name": "alternatePhoneNumber",
+            "label": "REGISTRATION_ALTERNATE_PHONE_NUMBER",
+            "shown": true
           }
         ]
       },
       {
-        "name": "Additional Information",
-        "translationKey": "REGISTRATION_SECTION_ADDITIONAL_INFO",
-        "controls": [
+        "type": "additionalInfo",
+        "section": "additional",
+        "label": "REGISTRATION_ADDITIONAL_PATIENT_INFORMATION_TITLE",
+        "attributes": [
           {
-            "type": "additionalInfo"
+            "name": "distanceFromCenter",
+            "label": "REGISTRATION_DISTANCE_FROM_CENTER",
+            "shown": true
+          },
+          {
+            "name": "isUrban",
+            "label": "REGISTRATION_IS_URBAN",
+            "shown": true
+          },
+          {
+            "name": "cluster",
+            "label": "REGISTRATION_CLUSTER",
+            "shown": true
+          },
+          {
+            "name": "RationCard",
+            "label": "REGISTRATION_RATION_CARD",
+            "shown": true
+          },
+          {
+            "name": "familyIncome",
+            "label": "REGISTRATION_FAMILY_INCOME",
+            "shown": true
+          },
+          {
+            "name": "debt",
+            "label": "REGISTRATION_DEBT",
+            "shown": true
+          },
+          {
+            "name": "email",
+            "label": "REGISTRATION_EMAIL",
+            "shown": true
           }
         ]
       },
       {
-        "name": "Identifiers",
-        "translationKey": "REGISTRATION_SECTION_IDENTIFIERS",
-        "controls": [
-          {
-            "type": "additionalIdentifiers"
-          }
-        ]
+        "type": "additionalIdentifiers",
+        "section": "identifiers"
       }
     ]
   },
