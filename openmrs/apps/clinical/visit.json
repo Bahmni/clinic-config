@@ -67,7 +67,7 @@
                 }
             },
             "prescriptions":{
-                "translationKey":"DASHBOARD_TITLE_PRESCRIPTIONS_KEY",
+                "translationKey":"DASHBOARD_TITLE_TREATMENTS_KEY",
                 "type":"prescription",
                 "displayOrder":5,
                 "hideVisitDate": true,
@@ -177,7 +177,7 @@
                 }
             },
             "prescriptions":{
-                "translationKey":"DASHBOARD_TITLE_PRESCRIPTIONS_KEY",
+                "translationKey":"DASHBOARD_TITLE_TREATMENTS_KEY",
                 "type":"prescription",
                 "displayOrder":5,
                 "hideVisitDate": true,
